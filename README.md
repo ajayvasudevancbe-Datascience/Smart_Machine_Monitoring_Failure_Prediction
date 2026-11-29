@@ -39,10 +39,11 @@ The project uses machine sensor information to identify potential failures and p
 | Plotly | Interactive Visualizations |
 | Streamlit | Dashboard Development |
 
+
 ## 🔄 Machine Learning Workflow
 
 ```mermaid
-flowchart TD
+flowchart TB
     A(["🏭 Dataset Collection"])
     B["1. Data Cleaning"]
     C["2. Exploratory Data Analysis"]
@@ -55,21 +56,31 @@ flowchart TD
     J["9. Interactive Visualization"]
     K(["🚀 Deployment"])
 
-    A --> B --> C --> D --> E
-    E --> F --> G --> H
-    H --> I --> J --> K
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    H --> I
+    I --> J
+    J --> K
 
-    style A fill:#D1FAE5,stroke:#059669,color:#064E3B,stroke-width:2px
-    style B fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
-    style C fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
-    style D fill:#FEF3C7,stroke:#D97706,color:#78350F
-    style E fill:#FEF3C7,stroke:#D97706,color:#78350F
-    style F fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
-    style G fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
-    style H fill:#FCE7F3,stroke:#DB2777,color:#831843
-    style I fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
-    style J fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
-    style K fill:#D1FAE5,stroke:#059669,color:#064E3B,stroke-width:2px
+    classDef start fill:#D1FAE5,stroke:#059669,color:#064E3B,stroke-width:2px
+    classDef data fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
+    classDef model fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
+    classDef output fill:#FEF3C7,stroke:#D97706,color:#78350F
+    classDef finish fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px
+
+    class A start
+    class B,C,D,E data
+    class F,G model
+    class H,I,J output
+    class K finish
+```
+
+   
 ```
 
 ## 💡 Key Features
