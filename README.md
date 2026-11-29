@@ -41,7 +41,11 @@ The project uses machine sensor information to identify potential failures and p
 
 
 ## 🔄 Machine Learning Workflow
-https://github.com/ajayvasudevancbe-Datascience/Smart_Machine_Monitoring_-_Failure_Prediction/blob/main/Workflow/Workflow.png?raw=tru
+
+![Machine Learning Workflow](images/machine-learning-workflow.png)
+
+[🔍 View Full Workflow Image](images/machine-learning-workflow.png)
+
 
    
 
