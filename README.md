@@ -41,44 +41,7 @@ The project uses machine sensor information to identify potential failures and p
 
 
 ## 🔄 Machine Learning Workflow
-
-```mermaid
-flowchart TB
-    A(["🏭 Dataset Collection"])
-    B["1. Data Cleaning"]
-    C["2. Exploratory Data Analysis"]
-    D["3. Feature Engineering"]
-    E["4. Data Preprocessing"]
-    F["5. Model Training"]
-    G["6. Model Evaluation"]
-    H["7. Failure Prediction"]
-    I["8. Dashboard Development"]
-    J["9. Interactive Visualization"]
-    K(["🚀 Deployment"])
-
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> G
-    G --> H
-    H --> I
-    I --> J
-    J --> K
-
-    classDef start fill:#D1FAE5,stroke:#059669,color:#064E3B,stroke-width:2px
-    classDef data fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
-    classDef model fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
-    classDef output fill:#FEF3C7,stroke:#D97706,color:#78350F
-    classDef finish fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:2px
-
-    class A start
-    class B,C,D,E data
-    class F,G model
-    class H,I,J output
-    class K finish
-```
+https://github.com/ajayvasudevancbe-Datascience/Smart_Machine_Monitoring_-_Failure_Prediction/blob/main/Workflow/Workflow.png?raw=tru
 
    
 
